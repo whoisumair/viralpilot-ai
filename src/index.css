@@ -1,0 +1,105 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #D2BBFF;
+  --color-on-primary: #25005A;
+  --color-primary-container: #7C3AED;
+  --color-on-primary-container: #F7EDFF;
+  --color-secondary: #A4C9FF;
+  --color-on-secondary: #001C39;
+  --color-secondary-container: #0267B8;
+  --color-on-secondary-container: #EBF1FF;
+  --color-tertiary: #FFB784;
+  --color-on-tertiary: #301400;
+  --color-tertiary-container: #A15100;
+  --color-on-tertiary-container: #FFEDE4;
+  --color-success: #4ADE80;
+  --color-on-success: #052E16;
+  --color-warning: #FBBF24;
+  --color-on-warning: #451A03;
+  --color-error: #FFB4AB;
+  --color-on-error: #690005;
+  --color-error-container: #93000A;
+  --color-on-error-container: #FFDAD6;
+  --color-background: #13131A;
+  --color-on-background: #E4E1EB;
+  --color-surface: #13131A;
+  --color-surface-dim: #0E0E14;
+  --color-surface-bright: #34343C;
+  --color-surface-container-lowest: #0E0E14;
+  --color-surface-container-low: #1B1B22;
+  --color-surface-container: #1F1F26;
+  --color-surface-container-high: #2A2931;
+  --color-surface-container-highest: #34343C;
+  --color-on-surface: #E4E1EB;
+  --color-surface-variant: #332E3E;
+  --color-on-surface-variant: #CCC3D8;
+  --color-outline: #958DA1;
+  --color-outline-variant: #332E3E;
+  --color-inverse-surface: #E4E1EB;
+  --color-inverse-on-surface: #1B1B22;
+  --color-inverse-primary: #630ED4;
+  --color-scrim: #000000;
+
+  --font-display: "Hubot Sans", system-ui, sans-serif;
+  --font-headline: "Hubot Sans", system-ui, sans-serif;
+  --font-title: "Commissioner", system-ui, sans-serif;
+  --font-body: "Commissioner", system-ui, sans-serif;
+  --font-label: "Commissioner", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+}
+
+@layer base {
+  html {
+    background-color: #13131A;
+    color: #E4E1EB;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid #D2BBFF;
+      outline-offset: 2px;
+    }
+  }
+}
+
+/* Custom subtle scrollbars for dark creator studio */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0E0E14;
+}
+::-webkit-scrollbar-thumb {
+  background: #332E3E;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #484158;
+}

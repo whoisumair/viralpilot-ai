@@ -1,0 +1,375 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects — ViralPilot AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5b996df7f12cea21===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#25005A',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#F7EDFF',
+        'secondary': '#A4C9FF',
+        'on-secondary': '#001C39',
+        'secondary-container': '#0267B8',
+        'on-secondary-container': '#EBF1FF',
+        'tertiary': '#FFB784',
+        'on-tertiary': '#301400',
+        'tertiary-container': '#A15100',
+        'on-tertiary-container': '#FFEDE4',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#13131A',
+        'on-background': '#E4E1EB',
+        'surface': '#13131A',
+        'surface-dim': '#0E0E14',
+        'surface-bright': '#34343C',
+        'surface-container-lowest': '#0E0E14',
+        'surface-container-low': '#1B1B22',
+        'surface-container': '#1F1F26',
+        'surface-container-high': '#2A2931',
+        'surface-container-highest': '#34343C',
+        'on-surface': '#E4E1EB',
+        'surface-variant': '#332E3E',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#332E3E',
+        'inverse-surface': '#E4E1EB',
+        'inverse-on-surface': '#1B1B22',
+        'inverse-primary': '#630ED4',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Hubot Sans"', 'sans-serif'],
+        'headline': ['"Hubot Sans"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Hubot+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-surface">
+
+    <!-- Persistent Left Sidebar -->
+    <aside class="hidden lg:flex w-64 shrink-0 flex-col justify-between border-r border-outline-variant bg-surface-container-low p-gutter-md min-h-screen">
+      <div class="flex flex-col gap-gutter-lg">
+        <a href="../landing-page/LandingPage.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="28" height="28" rx="8" fill="#7C3AED"></rect>
+            <path d="M7.5 9.5L13.5 20.5L19.5 9.5" stroke="#F7EDFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M21 5.5L21.65 7.35L23.5 8L21.65 8.65L21 10.5L20.35 8.65L18.5 8L20.35 7.35L21 5.5Z" fill="#A4C9FF"></path>
+          </svg>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">ViralPilot AI</span>
+        </a>
+
+        <nav aria-label="Studio navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../main-dashboard/MainDashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">space_dashboard</span>
+            <span>Dashboard</span>
+          </a>
+          <a href="../script-generator/ScriptGenerator.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">movie_edit</span>
+            <span>Script Generator</span>
+          </a>
+          <a href="../caption-generator/CaptionGenerator.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">tag</span>
+            <span>Captions &amp; Tags</span>
+          </a>
+          <a href="../ideas-generator/IdeasGenerator.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">lightbulb</span>
+            <span>Content Ideas</span>
+          </a>
+          <a href="../thumbnail-studio/ThumbnailStudio.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">image</span>
+            <span>Thumbnail Studio</span>
+          </a>
+          <a href="../content-calendar/ContentCalendar.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+            <span>Content Calendar</span>
+          </a>
+          <a href="../my-projects/MyProjects.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-primary-container text-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">folder_open</span>
+            <span>My Projects</span>
+          </a>
+        </nav>
+
+        <div class="pt-gutter-md border-t border-outline-variant flex flex-col gap-gutter-xs">
+          <a href="../pricing-subscription/PricingSubscription.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">workspace_premium</span>
+            <span>Plan &amp; Billing</span>
+          </a>
+          <a href="../profile-settings/ProfileSettings.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span>Profile &amp; Settings</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <div class="p-gutter-md rounded-lg bg-surface-container border border-outline-variant flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-sm text-on-surface-variant">AI CREDITS</span>
+            <span class="font-mono text-mono-sm text-primary tabular-nums">1,840 left</span>
+          </div>
+          <div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+            <div class="h-full w-3/4 rounded-full bg-primary"></div>
+          </div>
+          <a href="../pricing-subscription/PricingSubscription.html" class="font-label text-label-sm text-secondary hover:underline">Upgrade to Agency →</a>
+        </div>
+        <a href="../profile-settings/ProfileSettings.html" class="flex items-center gap-gutter-sm p-gutter-sm rounded-md hover:bg-surface-container transition-colors duration-state-change">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrASB-2r7kwwhxsQ3z95LxeGMz-QIdcWrOAFfEC7cOc9q3KOM3CSzdx9jW6X-FKVwGmPvsASDZAwjfTkQYtHqxkbIKW7hBoROrUHZPU5J3zi-OfFu1xVFJjkKZhvqSgr1VKXFkBgtUjYmyb1MOiR_UznV7cBSpSXjk3bl9Kx3PGioRRONq9SWsXm9GTTp4D3OesZcsOSFTXwJwa7DqDomZJjDiFcs9ijYhbuU6tEqm0eQHVeG6J_Z-SxsOKO" alt="Maya Lin" class="w-9 h-9 rounded-full object-cover" data-stitch-original-src="f70b6e1eadf9499d===../../images/avatar_creator_1.jpg">
+          <div class="min-w-0">
+            <p class="font-label text-label-md text-on-surface truncate">Maya Lin</p>
+            <p class="font-body text-body-sm text-on-surface-variant truncate">Creator Pro</p>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-30 h-16 px-gutter-lg border-b border-outline-variant bg-surface/85 backdrop-blur-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">My Projects</h1>
+          <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">4 items</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <div class="inline-flex items-center gap-gutter-xs p-gutter-xs rounded-md bg-surface-container-low border border-outline-variant">
+            <button type="button" data-layout="grid" class="proj-layout-btn p-gutter-xs rounded-sm bg-surface-container-high text-on-surface" aria-label="Grid view">
+              <span class="material-symbols-outlined text-[18px]">grid_view</span>
+            </button>
+            <button type="button" data-layout="list" class="proj-layout-btn p-gutter-xs rounded-sm text-on-surface-variant hover:text-on-surface" aria-label="List view">
+              <span class="material-symbols-outlined text-[18px]">view_list</span>
+            </button>
+          </div>
+          <a href="../script-generator/ScriptGenerator.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-10 rounded-md bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span>New Project</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-lg max-w-6xl w-full mx-auto flex flex-col gap-gutter-lg">
+        <!-- Search, Filter, Sort -->
+        <section class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-gutter-md">
+          <div class="relative flex-1 max-w-md">
+            <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[18px] text-outline" aria-hidden="true">search</span>
+            <input id="proj-search" type="search" placeholder="Search scripts, captions, thumbnails..." class="w-full pl-10 pr-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary text-body-md">
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <select id="proj-filter" class="px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant text-body-md">
+              <option value="all">All Types</option>
+              <option value="script">Scripts</option>
+              <option value="thumbnail">Thumbnails</option>
+              <option value="caption">Captions</option>
+              <option value="idea">Ideas</option>
+            </select>
+            <select class="px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant text-body-md">
+              <option>Newest First</option>
+              <option>Highest Viral Score</option>
+              <option>A–Z</option>
+            </select>
+          </div>
+        </section>
+
+        <!-- Projects Grid -->
+        <section id="projects-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-type="script" class="proj-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-surface-container border border-outline-variant">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container/20 text-primary font-label text-label-sm">Script</span>
+                <span class="font-mono text-mono-sm text-outline">2h ago</span>
+              </div>
+              <h2 class="font-headline text-title-lg text-on-surface">5 AI Tools That Cut Editing Time by 80%</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">YouTube Shorts · 45s · &#34;Most creators spend 4 hours editing...&#34;</p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+              <a href="../script-generator/ScriptGenerator.html" class="font-label text-label-md text-primary hover:underline">Edit</a>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Duplicate</button>
+                <button type="button" class="del-proj font-label text-label-sm text-error hover:underline">Delete</button>
+              </div>
+            </div>
+          </article>
+
+          <article data-type="thumbnail" class="proj-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-surface-container border border-outline-variant">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container/20 text-secondary font-label text-label-sm">Thumbnail</span>
+                <span class="font-mono text-mono-sm text-outline">5h ago</span>
+              </div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrASPNwvRtn0bRUS5FJU7ieY1v5SxhUBHrLIEoyH6F_Y0MdT5oE73WQFT6DqHLZdgaOE7v_vRrZHuFn0prng0fRPRi5WuOL7HDlTQaGFZEAYHj34tW5H5g-hDPylb1jD-XpwmHheY-wkYMNHCf2XwPaEeFj8NQPW9mB7awj9Px-kijZiyJn2BAalEvUlkl6p-lbIVGbs92Q7zMz4z_9ErWSO5Xl8Cc25CrtBOFaer81zeNyjWrl9FHvkqqKBeA" alt="Holographic Creator Desk Cover" class="w-full h-32 object-cover rounded-md border border-outline-variant" data-stitch-original-src="f692edf6210dac58===../../images/thumbnail_hero_ai.jpg">
+              <h2 class="font-headline text-title-lg text-on-surface">Holographic Creator Desk Cover</h2>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+              <a href="../thumbnail-studio/ThumbnailStudio.html" class="font-label text-label-md text-primary hover:underline">Edit</a>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Duplicate</button>
+                <button type="button" class="del-proj font-label text-label-sm text-error hover:underline">Delete</button>
+              </div>
+            </div>
+          </article>
+
+          <article data-type="caption" class="proj-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-surface-container border border-outline-variant">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high text-on-surface font-label text-label-sm">Captions</span>
+                <span class="font-mono text-mono-sm text-outline">Yesterday</span>
+              </div>
+              <h2 class="font-headline text-title-lg text-on-surface">Morning Desk Reset Carousel</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Instagram Reels · 3 variations + 7 smart hashtags</p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+              <a href="../caption-generator/CaptionGenerator.html" class="font-label text-label-md text-primary hover:underline">Edit</a>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Duplicate</button>
+                <button type="button" class="del-proj font-label text-label-sm text-error hover:underline">Delete</button>
+              </div>
+            </div>
+          </article>
+
+          <article data-type="idea" class="proj-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-surface-container border border-outline-variant">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-success text-on-success font-label text-label-sm">Idea</span>
+                <span class="font-mono text-mono-sm text-outline">Dec 18</span>
+              </div>
+              <h2 class="font-headline text-title-lg text-on-surface">2-Second Visual Trick for Watch Time</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">TikTok · Saved to Q4 Viral Hooks collection</p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+              <a href="../ideas-generator/IdeasGenerator.html" class="font-label text-label-md text-primary hover:underline">Open</a>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Duplicate</button>
+                <button type="button" class="del-proj font-label text-label-sm text-error hover:underline">Delete</button>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- Empty State (shown when search yields 0) -->
+        <section id="projects-empty" hidden class="p-section rounded-xl bg-surface-container border border-outline-variant text-center flex flex-col items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-[36px] text-outline" aria-hidden="true">folder_off</span>
+          <h2 class="font-headline text-title-lg text-on-surface">No matching projects found</h2>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md">Try clearing your search filter or create a new AI script or thumbnail.</p>
+          <button type="button" onclick="document.getElementById(&#39;proj-search&#39;).value=&#39;&#39;; filterProjects();" class="px-gutter-lg py-gutter-sm rounded-md bg-primary-container text-on-primary-container font-label text-label-md">Reset Filters</button>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const container = document.getElementById('projects-container');
+    const emptyState = document.getElementById('projects-empty');
+    function filterProjects() {
+      const q = document.getElementById('proj-search').value.toLowerCase();
+      const type = document.getElementById('proj-filter').value;
+      let visible = 0;
+      document.querySelectorAll('.proj-card').forEach((card) => {
+        const matchType = type === 'all' || card.dataset.type === type;
+        const matchText = card.textContent.toLowerCase().includes(q);
+        const show = matchType && matchText;
+        card.hidden = !show;
+        if (show) visible++;
+      });
+      emptyState.hidden = visible > 0;
+    }
+    document.getElementById('proj-search').addEventListener('input', filterProjects);
+    document.getElementById('proj-filter').addEventListener('change', filterProjects);
+    document.querySelectorAll('.del-proj').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        btn.closest('.proj-card').remove();
+        filterProjects();
+      });
+    });
+    document.querySelectorAll('.proj-layout-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const isGrid = btn.dataset.layout === 'grid';
+        container.className = isGrid
+          ? 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch'
+          : 'grid grid-cols-1 gap-gutter-md';
+        document.querySelectorAll('.proj-layout-btn').forEach((b) => {
+          b.className = b === btn
+            ? 'proj-layout-btn p-gutter-xs rounded-sm bg-surface-container-high text-on-surface'
+            : 'proj-layout-btn p-gutter-xs rounded-sm text-on-surface-variant hover:text-on-surface';
+        });
+      });
+    });
+  </script>
+
+
+</body></html>

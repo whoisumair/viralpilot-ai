@@ -1,0 +1,404 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Viral Script Generator — ViralPilot AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5b996df7f12cea21===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#25005A',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#F7EDFF',
+        'secondary': '#A4C9FF',
+        'on-secondary': '#001C39',
+        'secondary-container': '#0267B8',
+        'on-secondary-container': '#EBF1FF',
+        'tertiary': '#FFB784',
+        'on-tertiary': '#301400',
+        'tertiary-container': '#A15100',
+        'on-tertiary-container': '#FFEDE4',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#13131A',
+        'on-background': '#E4E1EB',
+        'surface': '#13131A',
+        'surface-dim': '#0E0E14',
+        'surface-bright': '#34343C',
+        'surface-container-lowest': '#0E0E14',
+        'surface-container-low': '#1B1B22',
+        'surface-container': '#1F1F26',
+        'surface-container-high': '#2A2931',
+        'surface-container-highest': '#34343C',
+        'on-surface': '#E4E1EB',
+        'surface-variant': '#332E3E',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#332E3E',
+        'inverse-surface': '#E4E1EB',
+        'inverse-on-surface': '#1B1B22',
+        'inverse-primary': '#630ED4',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Hubot Sans"', 'sans-serif'],
+        'headline': ['"Hubot Sans"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Hubot+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-surface">
+
+    <!-- Persistent Left Sidebar -->
+    <aside class="hidden lg:flex w-64 shrink-0 flex-col justify-between border-r border-outline-variant bg-surface-container-low p-gutter-md min-h-screen">
+      <div class="flex flex-col gap-gutter-lg">
+        <a href="../landing-page/LandingPage.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="28" height="28" rx="8" fill="#7C3AED"></rect>
+            <path d="M7.5 9.5L13.5 20.5L19.5 9.5" stroke="#F7EDFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M21 5.5L21.65 7.35L23.5 8L21.65 8.65L21 10.5L20.35 8.65L18.5 8L20.35 7.35L21 5.5Z" fill="#A4C9FF"></path>
+          </svg>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">ViralPilot AI</span>
+        </a>
+
+        <nav aria-label="Studio navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../main-dashboard/MainDashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">space_dashboard</span>
+            <span>Dashboard</span>
+          </a>
+          <a href="../script-generator/ScriptGenerator.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-primary-container text-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">movie_edit</span>
+            <span>Script Generator</span>
+          </a>
+          <a href="../caption-generator/CaptionGenerator.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">tag</span>
+            <span>Captions &amp; Tags</span>
+          </a>
+          <a href="../ideas-generator/IdeasGenerator.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">lightbulb</span>
+            <span>Content Ideas</span>
+          </a>
+          <a href="../thumbnail-studio/ThumbnailStudio.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">image</span>
+            <span>Thumbnail Studio</span>
+          </a>
+          <a href="../content-calendar/ContentCalendar.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+            <span>Content Calendar</span>
+          </a>
+          <a href="../my-projects/MyProjects.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">folder_open</span>
+            <span>My Projects</span>
+          </a>
+        </nav>
+
+        <div class="pt-gutter-md border-t border-outline-variant flex flex-col gap-gutter-xs">
+          <a href="../pricing-subscription/PricingSubscription.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">workspace_premium</span>
+            <span>Plan &amp; Billing</span>
+          </a>
+          <a href="../profile-settings/ProfileSettings.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span>Profile &amp; Settings</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <div class="p-gutter-md rounded-lg bg-surface-container border border-outline-variant flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-sm text-on-surface-variant">AI CREDITS</span>
+            <span class="font-mono text-mono-sm text-primary tabular-nums">1,840 left</span>
+          </div>
+          <div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+            <div class="h-full w-3/4 rounded-full bg-primary"></div>
+          </div>
+          <a href="../pricing-subscription/PricingSubscription.html" class="font-label text-label-sm text-secondary hover:underline">Upgrade to Agency →</a>
+        </div>
+        <a href="../profile-settings/ProfileSettings.html" class="flex items-center gap-gutter-sm p-gutter-sm rounded-md hover:bg-surface-container transition-colors duration-state-change">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrASB-2r7kwwhxsQ3z95LxeGMz-QIdcWrOAFfEC7cOc9q3KOM3CSzdx9jW6X-FKVwGmPvsASDZAwjfTkQYtHqxkbIKW7hBoROrUHZPU5J3zi-OfFu1xVFJjkKZhvqSgr1VKXFkBgtUjYmyb1MOiR_UznV7cBSpSXjk3bl9Kx3PGioRRONq9SWsXm9GTTp4D3OesZcsOSFTXwJwa7DqDomZJjDiFcs9ijYhbuU6tEqm0eQHVeG6J_Z-SxsOKO" alt="Maya Lin" class="w-9 h-9 rounded-full object-cover" data-stitch-original-src="f70b6e1eadf9499d===../../images/avatar_creator_1.jpg">
+          <div class="min-w-0">
+            <p class="font-label text-label-md text-on-surface truncate">Maya Lin</p>
+            <p class="font-body text-body-sm text-on-surface-variant truncate">Creator Pro</p>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-30 min-h-16 py-gutter-sm px-gutter-lg border-b border-outline-variant bg-surface/85 backdrop-blur-md flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">AI Viral Script Generator</h1>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high font-mono text-mono-sm text-primary tabular-nums">5 credits / run</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" id="btn-copy-script" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-9 rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:bg-surface-container-highest font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+            <span>Copy</span>
+          </button>
+          <button type="button" id="btn-save-script" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-9 rounded-md bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">bookmark_add</span>
+            <span>Save Project</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-lg max-w-6xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+        <!-- Left Controls Panel -->
+        <section class="lg:col-span-4 p-gutter-lg rounded-xl bg-surface-container border border-outline-variant flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-title-lg text-on-surface">Script Parameters</h2>
+
+          <!-- Platform -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface">Target platform</span>
+            <div class="grid grid-cols-2 gap-gutter-xs">
+              <button type="button" class="script-plat px-gutter-sm py-gutter-sm rounded-md bg-primary-container text-on-primary-container font-label text-label-md">YouTube Shorts</button>
+              <button type="button" class="script-plat px-gutter-sm py-gutter-sm rounded-md bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface font-label text-label-md">TikTok</button>
+              <button type="button" class="script-plat px-gutter-sm py-gutter-sm rounded-md bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface font-label text-label-md">Instagram Reels</button>
+              <button type="button" class="script-plat px-gutter-sm py-gutter-sm rounded-md bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface font-label text-label-md">Facebook Video</button>
+            </div>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface">Content niche</span>
+            <select class="w-full px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary text-body-md">
+              <option>Creator Productivity &amp; AI</option>
+              <option>Tech Reviews &amp; Setups</option>
+              <option>Personal Finance</option>
+              <option>Fitness &amp; Habits</option>
+            </select>
+          </label>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface">Duration</span>
+              <select class="w-full px-gutter-sm py-gutter-sm rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary text-body-md">
+                <option>45 seconds</option>
+                <option>30 seconds</option>
+                <option>60 seconds</option>
+                <option>3 minutes</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface">Language</span>
+              <select class="w-full px-gutter-sm py-gutter-sm rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary text-body-md">
+                <option>English (US)</option>
+                <option>Spanish</option>
+                <option>French</option>
+                <option>German</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface">Tone</span>
+            <select class="w-full px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary text-body-md">
+              <option>Sharp &amp; Energetic</option>
+              <option>Storytelling &amp; Calm</option>
+              <option>Bold &amp; Contrarian</option>
+              <option>Educational</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface">Topic or keyword</span>
+            <textarea rows="3" class="w-full px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary text-body-md">5 AI tools that cut short-form video editing time by 80%</textarea>
+          </label>
+
+          <button type="button" id="btn-generate-script" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-md bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+            <span>Generate Viral Script</span>
+          </button>
+        </section>
+
+        <!-- Right Editable Professional Workspace -->
+        <section class="lg:col-span-8 flex flex-col gap-gutter-md">
+          <!-- Status Banner (Success / Loading) -->
+          <div id="script-status-banner" class="px-gutter-md py-gutter-sm rounded-lg bg-surface-container border border-outline-variant flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+              <span id="script-status-text" class="font-body text-body-sm text-on-surface">Script generated · Predicted Hook Retention: 94%</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" id="btn-regen-script" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container-high text-on-surface hover:bg-surface-container-highest font-label text-label-sm">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">refresh</span>
+                <span>Regenerate</span>
+              </button>
+              <a href="../caption-generator/CaptionGenerator.html" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container-high text-secondary hover:bg-surface-container-highest font-label text-label-sm">
+                <span>Generate Captions →</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hook Options -->
+          <article class="p-gutter-lg rounded-xl bg-surface-container border border-outline-variant flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-title-lg text-on-surface">01 · Viral Hook (0:00 – 0:03)</h2>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container/20 text-primary font-mono text-mono-sm">Curiosity Gap</span>
+            </div>
+            <div contenteditable="true" class="p-gutter-md rounded-lg bg-surface-container-low border border-outline-variant focus:border-primary focus:outline-none font-body text-body-lg text-on-surface">
+              &#34;Most creators spend 4 hours editing a 45-second Short—here is the 3-step AI pipeline that cut my production time by 80%.&#34;
+            </div>
+          </article>
+
+          <!-- Script & Scene Descriptions -->
+          <article class="p-gutter-lg rounded-xl bg-surface-container border border-outline-variant flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-title-lg text-on-surface">02 · Script &amp; Scene Beats (0:04 – 0:38)</h2>
+              <span class="font-mono text-mono-sm text-on-surface-variant">Click any block to edit</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="p-gutter-md rounded-lg bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-secondary">SCENE 1 · 0:04 – 0:15</span>
+                  <span class="font-body text-body-sm text-outline">Visual: Fast screen recording of ViralPilot hook scorer</span>
+                </div>
+                <p contenteditable="true" class="font-body text-body-md text-on-surface focus:outline-none">
+                  &#34;First, stop writing from a blank page. Drop your topic into ViralPilot AI and pick the highest-scoring curiosity hook before you even turn on your camera.&#34;
+                </p>
+              </div>
+
+              <div class="p-gutter-md rounded-lg bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-secondary">SCENE 2 · 0:16 – 0:28</span>
+                  <span class="font-body text-body-sm text-outline">Visual: Tight A-roll punch-in + kinetic captions</span>
+                </div>
+                <p contenteditable="true" class="font-body text-body-md text-on-surface focus:outline-none">
+                  &#34;Second, batch your B-roll cues right from the generated scene list. Every 4 seconds gets a visual pattern interrupt so viewers never swipe away.&#34;
+                </p>
+              </div>
+
+              <div class="p-gutter-md rounded-lg bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-secondary">SCENE 3 · 0:29 – 0:38</span>
+                  <span class="font-body text-body-sm text-outline">Visual: Split screen thumbnail + calendar drag</span>
+                </div>
+                <p contenteditable="true" class="font-body text-body-md text-on-surface focus:outline-none">
+                  &#34;Finally, generate your cover and captions in one click, then drop the whole package onto your weekly calendar.&#34;
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- CTA Block -->
+          <article class="p-gutter-lg rounded-xl bg-surface-container border border-outline-variant flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-title-lg text-on-surface">03 · Call to Action (0:39 – 0:45)</h2>
+            <div contenteditable="true" class="p-gutter-md rounded-lg bg-surface-container-low border border-outline-variant focus:border-primary focus:outline-none font-body text-body-md text-on-surface">
+              &#34;Comment &#39;PILOT&#39; and I&#39;ll send you my exact 5-tool checklist so you can ship twice as fast this week.&#34;
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.script-plat').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.script-plat').forEach((b) => {
+          b.className = b === btn
+            ? 'script-plat px-gutter-sm py-gutter-sm rounded-md bg-primary-container text-on-primary-container font-label text-label-md'
+            : 'script-plat px-gutter-sm py-gutter-sm rounded-md bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface font-label text-label-md';
+        });
+      });
+    });
+
+    const statusText = document.getElementById('script-status-text');
+    document.getElementById('btn-generate-script').addEventListener('click', () => {
+      statusText.textContent = 'Generating fresh hook & retention beats...';
+      setTimeout(() => {
+        statusText.textContent = 'Updated script generated · Predicted Hook Retention: 96%';
+      }, 600);
+    });
+    document.getElementById('btn-regen-script').addEventListener('click', () => {
+      statusText.textContent = 'Regenerating variations...';
+      setTimeout(() => {
+        statusText.textContent = 'New variation ready · Predicted Hook Retention: 95%';
+      }, 500);
+    });
+    document.getElementById('btn-copy-script').addEventListener('click', () => {
+      statusText.textContent = 'Full script copied to clipboard.';
+    });
+    document.getElementById('btn-save-script').addEventListener('click', () => {
+      statusText.textContent = 'Saved to My Projects.';
+    });
+  </script>
+
+
+</body></html>

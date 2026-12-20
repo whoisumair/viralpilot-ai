@@ -1,0 +1,615 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ViralPilot AI — Your AI-powered shortcut to viral content</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5b996df7f12cea21===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#25005A',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#F7EDFF',
+        'secondary': '#A4C9FF',
+        'on-secondary': '#001C39',
+        'secondary-container': '#0267B8',
+        'on-secondary-container': '#EBF1FF',
+        'tertiary': '#FFB784',
+        'on-tertiary': '#301400',
+        'tertiary-container': '#A15100',
+        'on-tertiary-container': '#FFEDE4',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#13131A',
+        'on-background': '#E4E1EB',
+        'surface': '#13131A',
+        'surface-dim': '#0E0E14',
+        'surface-bright': '#34343C',
+        'surface-container-lowest': '#0E0E14',
+        'surface-container-low': '#1B1B22',
+        'surface-container': '#1F1F26',
+        'surface-container-high': '#2A2931',
+        'surface-container-highest': '#34343C',
+        'on-surface': '#E4E1EB',
+        'surface-variant': '#332E3E',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#332E3E',
+        'inverse-surface': '#E4E1EB',
+        'inverse-on-surface': '#1B1B22',
+        'inverse-primary': '#630ED4',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Hubot Sans"', 'sans-serif'],
+        'headline': ['"Hubot Sans"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Hubot+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <!-- Sticky Glassmorphic Header -->
+    <header class="sticky top-0 z-40 border-b border-outline-variant bg-surface/85 backdrop-blur-md">
+      <div class="max-w-6xl mx-auto px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <a href="LandingPage.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="28" height="28" rx="8" fill="#7C3AED"></rect>
+            <path d="M7.5 9.5L13.5 20.5L19.5 9.5" stroke="#F7EDFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M21 5.5L21.65 7.35L23.5 8L21.65 8.65L21 10.5L20.35 8.65L18.5 8L20.35 7.35L21 5.5Z" fill="#A4C9FF"></path>
+          </svg>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">ViralPilot AI</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#features" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">AI Tools</a>
+          <a href="#how-it-works" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Workflow</a>
+          <a href="#testimonials" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Creators</a>
+          <a href="#pricing" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Pricing</a>
+          <a href="#faq" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../authentication/Authentication.html" class="hidden sm:inline-flex px-gutter-md py-gutter-sm rounded-md font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+            Sign in
+          </a>
+          <a href="../main-dashboard/MainDashboard.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-gutter-sm min-h-10 rounded-md bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Start Creating Free</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="relative overflow-hidden border-b border-outline-variant bg-gradient-to-b from-surface-container-low via-surface to-surface">
+        <div class="max-w-6xl mx-auto px-gutter-lg pt-section pb-section">
+          <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant">
+              <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Create Smarter. Grow Faster. Go Viral.</span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              Your AI-powered shortcut to viral content.
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty">
+              Write retention-engineered scripts, generate click-worthy thumbnails, craft platform-native captions, and schedule every Reel, Short, and TikTok from one unified creator studio.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-sm">
+              <a href="../main-dashboard/MainDashboard.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md min-h-12 rounded-md bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bolt</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Start Creating Free</span>
+              </a>
+              <a href="#features" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md min-h-12 rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:bg-surface-container-highest transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore AI Tools</span>
+              </a>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-gutter-lg pt-gutter-sm text-on-surface-variant">
+              <span class="inline-flex items-center gap-gutter-xs font-body text-body-sm">
+                <span class="material-symbols-outlined text-[16px] text-success" aria-hidden="true">check_circle</span>
+                No credit card required
+              </span>
+              <span class="inline-flex items-center gap-gutter-xs font-body text-body-sm">
+                <span class="material-symbols-outlined text-[16px] text-secondary" aria-hidden="true">play_circle</span>
+                YouTube, TikTok, Reels &amp; Facebook
+              </span>
+              <span class="inline-flex items-center gap-gutter-xs font-body text-body-sm">
+                <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">groups</span>
+                Trusted by 48,000+ creators
+              </span>
+            </div>
+          </div>
+
+          <!-- Attractive Product Dashboard Preview -->
+          <div class="mt-section rounded-xl border border-outline-variant bg-surface-container-low p-gutter-sm shadow-2xl">
+            <div class="rounded-lg border border-outline-variant bg-surface-container-lowest overflow-hidden">
+              <!-- Preview Top Chrome -->
+              <div class="flex items-center justify-between px-gutter-md py-gutter-sm border-b border-outline-variant bg-surface-container-low">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="w-2.5 h-2.5 rounded-full bg-outline-variant"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-outline-variant"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-outline-variant"></span>
+                  <span data-design-text-token="mono-sm" class="ml-gutter-sm font-mono text-mono-sm text-outline">studio.viralpilot.ai/workspace</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high font-mono text-mono-sm text-primary tabular-nums">1,840 credits</span>
+                </div>
+              </div>
+
+              <!-- Preview Interior Grid -->
+              <div class="grid grid-cols-1 lg:grid-cols-12">
+                <!-- Mini Sidebar -->
+                <aside class="hidden lg:flex lg:col-span-3 flex-col gap-gutter-sm p-gutter-md border-r border-outline-variant bg-surface-container-low">
+                  <div class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded bg-primary-container text-on-primary-container">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">movie_edit</span>
+                    <span class="font-label text-label-md">Viral Script Studio</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-on-surface-variant">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">tag</span>
+                    <span class="font-label text-label-md">Caption &amp; Hashtags</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-on-surface-variant">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lightbulb</span>
+                    <span class="font-label text-label-md">Content Ideas</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-on-surface-variant">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">image</span>
+                    <span class="font-label text-label-md">Thumbnail Studio</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-on-surface-variant">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+                    <span class="font-label text-label-md">Content Calendar</span>
+                  </div>
+                </aside>
+
+                <!-- Preview Main Canvas -->
+                <div class="lg:col-span-9 p-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-stretch">
+                  <div class="md:col-span-7 flex flex-col gap-gutter-md p-gutter-md rounded-lg bg-surface-container border border-outline-variant">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span class="font-label text-label-md text-secondary">Generated TikTok Script · 45s</span>
+                      <span class="px-gutter-sm py-gutter-xs rounded-full bg-success text-on-success font-label text-label-sm">94 Viral Score</span>
+                    </div>
+                    <div class="p-gutter-md rounded-md bg-surface-container-low border border-outline-variant">
+                      <p class="font-label text-label-sm text-primary mb-gutter-xs">0:00 – 0:03 · PATTERN INTERRUPT HOOK</p>
+                      <p class="font-body text-body-md text-on-surface">
+                        &#34;Most creators spend 4 hours editing a 45-second Short—here is the 3-step AI pipeline that cut my production time by 80%.&#34;
+                      </p>
+                    </div>
+                    <div class="p-gutter-md rounded-md bg-surface-container-low border border-outline-variant">
+                      <p class="font-label text-label-sm text-secondary mb-gutter-xs">0:04 – 0:28 · RETENTION BEATS</p>
+                      <p class="font-body text-body-sm text-on-surface-variant">
+                        B-roll: Screen capture of hook scoring → Cut to tight desk shot → Overlay retention graph rising to 78%.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="md:col-span-5 flex flex-col justify-between gap-gutter-md p-gutter-md rounded-lg bg-surface-container border border-outline-variant">
+                    <div>
+                      <p class="font-label text-label-md text-on-surface-variant mb-gutter-sm">AI Thumbnail Preview</p>
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrASPNwvRtn0bRUS5FJU7ieY1v5SxhUBHrLIEoyH6F_Y0MdT5oE73WQFT6DqHLZdgaOE7v_vRrZHuFn0prng0fRPRi5WuOL7HDlTQaGFZEAYHj34tW5H5g-hDPylb1jD-XpwmHheY-wkYMNHCf2XwPaEeFj8NQPW9mB7awj9Px-kijZiyJn2BAalEvUlkl6p-lbIVGbs92Q7zMz4z_9ErWSO5Xl8Cc25CrtBOFaer81zeNyjWrl9FHvkqqKBeA" alt="AI generated creator studio thumbnail preview" class="w-full h-36 object-cover rounded-md border border-outline-variant" data-stitch-original-src="f692edf6210dac58===../../images/thumbnail_hero_ai.jpg">
+                    </div>
+                    <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                      <div>
+                        <p class="font-body text-body-sm text-on-surface-variant">Est. CTR</p>
+                        <p class="font-mono text-title-md text-on-surface tabular-nums">11.4%</p>
+                      </div>
+                      <div>
+                        <p class="font-body text-body-sm text-on-surface-variant">Hook Score</p>
+                        <p class="font-mono text-title-md text-primary tabular-nums">9.4 / 10</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature Highlights -->
+      <section id="features" class="py-section border-b border-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg">
+          <div class="max-w-2xl mb-gutter-xl">
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface mb-gutter-sm text-balance">
+              Everything you need to go from raw idea to published hit.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+              Six specialized AI studios calibrated for short-form retention, search discovery, and multi-platform publishing.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-surface-container border border-outline-variant">
+              <div class="w-10 h-10 rounded-md bg-primary-container/20 border border-primary/30 flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">movie_edit</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">AI Viral Script Generator</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Generate timestamped hooks, visual scene cues, and high-converting CTAs tailored to YouTube, TikTok, Reels, or Facebook.
+              </p>
+            </article>
+
+            <article class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-surface-container border border-outline-variant">
+              <div class="w-10 h-10 rounded-md bg-secondary-container/20 border border-secondary/30 flex items-center justify-center text-secondary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">image</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">AI Thumbnail Studio</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Create crisp 16:9 and 9:16 cover concepts with curated creator presets, instant regeneration, and one-click export.
+              </p>
+            </article>
+
+            <article class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-surface-container border border-outline-variant">
+              <div class="w-10 h-10 rounded-md bg-primary-container/20 border border-primary/30 flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">tag</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Caption &amp; Hashtag Engine</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Produce multiple tone-matched caption variations and niche-ranked hashtag clusters engineered for organic reach.
+              </p>
+            </article>
+
+            <article class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-surface-container border border-outline-variant">
+              <div class="w-10 h-10 rounded-md bg-secondary-container/20 border border-secondary/30 flex items-center justify-center text-secondary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">lightbulb</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Trending Ideas Discovery</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Uncover breakout topics in your niche with pre-tested hook angles and save winning concepts straight to collections.
+              </p>
+            </article>
+
+            <article class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-surface-container border border-outline-variant">
+              <div class="w-10 h-10 rounded-md bg-primary-container/20 border border-primary/30 flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Visual Content Calendar</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Drag and drop scripts, thumbnails, and posts across weekly or monthly schedules with color-coded platform lanes.
+              </p>
+            </article>
+
+            <article class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-surface-container border border-outline-variant">
+              <div class="w-10 h-10 rounded-md bg-secondary-container/20 border border-secondary/30 flex items-center justify-center text-secondary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">tune</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Custom Brand Voice</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Train ViralPilot AI on your pacing, vocabulary, and signature sign-offs so every generated asset sounds unmistakably like you.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works -->
+      <section id="how-it-works" class="py-section border-b border-outline-variant bg-surface-container-low">
+        <div class="max-w-6xl mx-auto px-gutter-lg">
+          <div class="max-w-2xl mb-gutter-xl">
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface mb-gutter-sm">
+              From blank page to scheduled post in under 4 minutes.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant">
+              A repeatable three-step workflow built for solo creators and high-output media teams.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <div class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-surface-container border border-outline-variant">
+              <span class="font-mono text-mono-md text-primary">Step 01</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Pick a topic &amp; platform</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Choose YouTube Shorts, TikTok, Reels, or Facebook, set your target duration and tone, and drop in a keyword or trending idea.
+              </p>
+            </div>
+            <div class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-surface-container border border-outline-variant">
+              <span class="font-mono text-mono-md text-secondary">Step 02</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Refine script, captions &amp; cover</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Edit your AI-generated hook and scene beats inline, pair them with smart hashtags, and render a scroll-stopping thumbnail.
+              </p>
+            </div>
+            <div class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-surface-container border border-outline-variant">
+              <span class="font-mono text-mono-md text-primary">Step 03</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Schedule &amp; track momentum</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Drag your finished package onto the Content Calendar, get publishing reminders, and monitor weekly retention gains.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Creator Testimonials -->
+      <section id="testimonials" class="py-section border-b border-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg">
+          <div class="max-w-2xl mb-gutter-xl">
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface mb-gutter-sm">
+              Loved by creators shipping daily.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border border-outline-variant">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                &#34;Our Shorts retention jumped from 52% to 79% in three weeks. The hook variations alone save me two hours every morning.&#34;
+              </p>
+              <div class="flex items-center gap-gutter-md pt-gutter-md border-t border-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrASB-2r7kwwhxsQ3z95LxeGMz-QIdcWrOAFfEC7cOc9q3KOM3CSzdx9jW6X-FKVwGmPvsASDZAwjfTkQYtHqxkbIKW7hBoROrUHZPU5J3zi-OfFu1xVFJjkKZhvqSgr1VKXFkBgtUjYmyb1MOiR_UznV7cBSpSXjk3bl9Kx3PGioRRONq9SWsXm9GTTp4D3OesZcsOSFTXwJwa7DqDomZJjDiFcs9ijYhbuU6tEqm0eQHVeG6J_Z-SxsOKO" alt="Maya Lin" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="f70b6e1eadf9499d===../../images/avatar_creator_1.jpg">
+                <div>
+                  <p class="font-label text-label-lg text-on-surface">Maya Lin</p>
+                  <p class="font-body text-body-sm text-on-surface-variant">420K on YouTube Shorts</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border border-outline-variant">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                &#34;Finally an AI studio that doesn&#39;t sound robotic. Brand Voice locks in our agency&#39;s exact cadence across 14 client channels.&#34;
+              </p>
+              <div class="flex items-center gap-gutter-md pt-gutter-md border-t border-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCj4ZUgeO5mv0CcXQ9KGmvj6Daunup52s_h-h7lhXzKTHdJxvb6_7dvdCCkM9fVUB-j6cU1zt981mQmHoWhn0B884WpziXWTEaoGZss2STafxaEbs1IP2Bq1i8jgUc81aqYDLxrAo6VgOSyIyQmMQLdTfTl_sz7jKDqwB4RDQQ8-_oDUb1cts-GgLXKkpbvYgL_xkxjvuWkF1wVvWYGRwJ9QsuaXFjnED6M2nVF59T_kGEOvW4PI45NwO9n" alt="Devon Brooks" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="fe65e45005d0d14e===../../images/avatar_creator_2.jpg">
+                <div>
+                  <p class="font-label text-label-lg text-on-surface">Devon Brooks</p>
+                  <p class="font-body text-body-sm text-on-surface-variant">Founder, Frameline Media</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border border-outline-variant">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                &#34;Thumbnail Studio and the Content Calendar replaced three separate tools for me. I plan my entire month on Sunday night.&#34;
+              </p>
+              <div class="flex items-center gap-gutter-md pt-gutter-md border-t border-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC6V-3SKpSZNDurcKXd_I8njooAVXs3e17CvXFP-3uWmqHTD4_EqVupsHrBnlR-Z6RVHooktRziqO-IVEf2J0VgmpcUPpZ3mFkSi6UTBVit5S7V6mZpbSwLVeBrI0JBQAI8Eoaqt_B-rtklqBTNCZzlbSOoHdyooB_UNHDODPWDgzzVo7Duuv-M6_9eg0zmoTEweQbS4KuWt5WJQgSTgj_ukow98j9pXIWIzlYi05AhEKtFR56jd8J16c_q" alt="Elena Rostova" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="818eda911ac0c7ed===../../images/avatar_creator_3.jpg">
+                <div>
+                  <p class="font-label text-label-lg text-on-surface">Elena Rostova</p>
+                  <p class="font-body text-body-sm text-on-surface-variant">890K on TikTok &amp; Reels</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section id="pricing" class="py-section border-b border-outline-variant bg-surface-container-low">
+        <div class="max-w-6xl mx-auto px-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+            <div>
+              <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface mb-gutter-sm">
+                Simple pricing that scales with your reach.
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant">
+                Start free with 100 monthly credits. Upgrade anytime as your channel grows.
+              </p>
+            </div>
+            <div class="inline-flex items-center gap-gutter-xs p-gutter-xs rounded-md bg-surface-container border border-outline-variant self-start">
+              <button type="button" data-billing="monthly" class="billing-toggle px-gutter-md py-gutter-xs rounded-sm bg-primary-container text-on-primary-container font-label text-label-md transition-colors duration-state-change">Monthly</button>
+              <button type="button" data-billing="yearly" class="billing-toggle px-gutter-md py-gutter-xs rounded-sm bg-transparent text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">Yearly (Save 20%)</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Free Plan -->
+            <div class="flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border border-outline-variant">
+              <div class="flex flex-col gap-gutter-md">
+                <h3 class="font-headline text-title-lg text-on-surface">Free</h3>
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-headline text-display-md text-on-surface tabular-nums">$0</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">/month</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">For new creators testing AI-assisted hooks and captions.</p>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant font-body text-body-md text-on-surface-variant">
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check</span>100 AI credits / month</li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check</span>Script &amp; Caption Generators</li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check</span>5 saved projects</li>
+                </ul>
+              </div>
+              <a href="../authentication/Authentication.html" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-11 rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:bg-surface-container-highest font-label text-label-lg transition-colors duration-state-change">Start Free</a>
+            </div>
+
+            <!-- Creator Pro Plan -->
+            <div class="flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border-2 border-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-title-lg text-on-surface">Creator Pro</h3>
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Most Popular</span>
+                </div>
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span data-price-monthly="$29" data-price-yearly="$23" class="plan-price font-headline text-display-md text-on-surface tabular-nums">$29</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">/month</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">Full studio access for solo creators publishing 3–7x weekly.</p>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant font-body text-body-md text-on-surface">
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">check</span>2,500 AI credits / month</li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">check</span>AI Thumbnail Studio (4K export)</li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">check</span>Content Calendar &amp; Brand Voice</li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">check</span>Unlimited saved projects</li>
+                </ul>
+              </div>
+              <a href="../pricing-subscription/PricingSubscription.html" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-11 rounded-md bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label text-label-lg transition-colors duration-state-change">Start 7-Day Pro Trial</a>
+            </div>
+
+            <!-- Agency Plan -->
+            <div class="flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border border-outline-variant">
+              <div class="flex flex-col gap-gutter-md">
+                <h3 class="font-headline text-title-lg text-on-surface">Agency</h3>
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span data-price-monthly="$79" data-price-yearly="$63" class="plan-price font-headline text-display-md text-on-surface tabular-nums">$79</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">/month</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">For media teams, studios, and multi-channel creator rosters.</p>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant font-body text-body-md text-on-surface-variant">
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-secondary" aria-hidden="true">check</span>10,000 AI credits / month</li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-secondary" aria-hidden="true">check</span>Up to 10 team seats &amp; Brand Voices</li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-secondary" aria-hidden="true">check</span>Priority rendering &amp; API access</li>
+                </ul>
+              </div>
+              <a href="../pricing-subscription/PricingSubscription.html" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-11 rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:bg-surface-container-highest font-label text-label-lg transition-colors duration-state-change">Upgrade to Agency</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="py-section border-b border-outline-variant">
+        <div class="max-w-3xl mx-auto px-gutter-lg">
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface mb-gutter-xl text-center">
+            Frequently asked questions
+          </h2>
+
+          <div class="flex flex-col gap-gutter-md">
+            <details open class="group rounded-lg bg-surface-container border border-outline-variant p-gutter-lg">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-headline text-title-md text-on-surface">
+                <span>How do ViralPilot AI credits work?</span>
+                <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="mt-gutter-sm font-body text-body-md text-on-surface-variant">
+                Scripts and caption batches use 5 credits, idea discovery refreshes use 3 credits, and high-resolution AI thumbnails use 15 credits. Unused monthly credits roll over for 30 days on Pro and Agency plans.
+              </p>
+            </details>
+
+            <details class="group rounded-lg bg-surface-container border border-outline-variant p-gutter-lg">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-headline text-title-md text-on-surface">
+                <span>Can I train ViralPilot AI on my own speaking style?</span>
+                <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="mt-gutter-sm font-body text-body-md text-on-surface-variant">
+                Yes. In User Profile &amp; Settings, you can paste sample scripts or describe your Brand Voice—ViralPilot adapts hook pacing, vocabulary, and CTA style automatically.
+              </p>
+            </details>
+
+            <details class="group rounded-lg bg-surface-container border border-outline-variant p-gutter-lg">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-headline text-title-md text-on-surface">
+                <span>Which social platforms are supported?</span>
+                <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="mt-gutter-sm font-body text-body-md text-on-surface-variant">
+                Every generator and calendar workflow is tuned for YouTube Shorts &amp; Long-form, TikTok, Instagram Reels, and Facebook Video.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-lowest py-gutter-xl">
+      <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="28" height="28" rx="8" fill="#7C3AED"></rect>
+            <path d="M7.5 9.5L13.5 20.5L19.5 9.5" stroke="#F7EDFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M21 5.5L21.65 7.35L23.5 8L21.65 8.65L21 10.5L20.35 8.65L18.5 8L20.35 7.35L21 5.5Z" fill="#A4C9FF"></path>
+          </svg>
+          <span class="font-headline text-title-md text-on-surface">ViralPilot AI</span>
+          <span class="font-body text-body-sm text-outline ml-gutter-sm">© 2026 ViralPilot AI Inc.</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg font-body text-body-sm text-on-surface-variant">
+          <a href="#features" class="hover:text-on-surface">AI Tools</a>
+          <a href="#pricing" class="hover:text-on-surface">Pricing</a>
+          <a href="../authentication/Authentication.html" class="hover:text-on-surface">Sign in</a>
+          <a href="../mobile-experience/MobileExperience.html" class="hover:text-on-surface">Mobile App</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    document.querySelectorAll('.billing-toggle').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.dataset.billing;
+        document.querySelectorAll('.billing-toggle').forEach((b) => {
+          b.className = b.dataset.billing === mode
+            ? 'billing-toggle px-gutter-md py-gutter-xs rounded-sm bg-primary-container text-on-primary-container font-label text-label-md transition-colors duration-state-change'
+            : 'billing-toggle px-gutter-md py-gutter-xs rounded-sm bg-transparent text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change';
+        });
+        document.querySelectorAll('.plan-price').forEach((el) => {
+          el.textContent = mode === 'yearly' ? el.dataset.priceYearly : el.dataset.priceMonthly;
+        });
+      });
+    });
+  </script>
+
+
+</body></html>

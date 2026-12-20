@@ -1,0 +1,326 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Authentication — ViralPilot AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5b996df7f12cea21===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#25005A',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#F7EDFF',
+        'secondary': '#A4C9FF',
+        'on-secondary': '#001C39',
+        'secondary-container': '#0267B8',
+        'on-secondary-container': '#EBF1FF',
+        'tertiary': '#FFB784',
+        'on-tertiary': '#301400',
+        'tertiary-container': '#A15100',
+        'on-tertiary-container': '#FFEDE4',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#13131A',
+        'on-background': '#E4E1EB',
+        'surface': '#13131A',
+        'surface-dim': '#0E0E14',
+        'surface-bright': '#34343C',
+        'surface-container-lowest': '#0E0E14',
+        'surface-container-low': '#1B1B22',
+        'surface-container': '#1F1F26',
+        'surface-container-high': '#2A2931',
+        'surface-container-highest': '#34343C',
+        'on-surface': '#E4E1EB',
+        'surface-variant': '#332E3E',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#332E3E',
+        'inverse-surface': '#E4E1EB',
+        'inverse-on-surface': '#1B1B22',
+        'inverse-primary': '#630ED4',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Hubot Sans"', 'sans-serif'],
+        'headline': ['"Hubot Sans"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Hubot+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen grid grid-cols-1 lg:grid-cols-12">
+
+    <!-- Left Column: Auth Forms -->
+    <main class="lg:col-span-6 flex flex-col justify-between p-gutter-lg md:p-section bg-surface">
+      <div class="flex items-center justify-between">
+        <a href="../landing-page/LandingPage.html" class="flex items-center gap-gutter-sm">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="28" height="28" rx="8" fill="#7C3AED"></rect>
+            <path d="M7.5 9.5L13.5 20.5L19.5 9.5" stroke="#F7EDFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M21 5.5L21.65 7.35L23.5 8L21.65 8.65L21 10.5L20.35 8.65L18.5 8L20.35 7.35L21 5.5Z" fill="#A4C9FF"></path>
+          </svg>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">ViralPilot AI</span>
+        </a>
+        <a href="../landing-page/LandingPage.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface">Back to site</a>
+      </div>
+
+      <div class="w-full max-w-md mx-auto my-gutter-xl flex flex-col gap-gutter-lg">
+        <!-- View Switcher Tabs -->
+        <div role="tablist" aria-label="Authentication mode" class="grid grid-cols-4 gap-gutter-xs p-gutter-xs rounded-md bg-surface-container-low border border-outline-variant">
+          <button role="tab" type="button" data-auth-tab="login" aria-selected="true" class="auth-tab px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high text-on-surface font-label text-label-md">Sign in</button>
+          <button role="tab" type="button" data-auth-tab="signup" aria-selected="false" class="auth-tab px-gutter-sm py-gutter-xs rounded-sm text-on-surface-variant hover:text-on-surface font-label text-label-md">Sign up</button>
+          <button role="tab" type="button" data-auth-tab="forgot" aria-selected="false" class="auth-tab px-gutter-sm py-gutter-xs rounded-sm text-on-surface-variant hover:text-on-surface font-label text-label-md">Reset</button>
+          <button role="tab" type="button" data-auth-tab="verify" aria-selected="false" class="auth-tab px-gutter-sm py-gutter-xs rounded-sm text-on-surface-variant hover:text-on-surface font-label text-label-md">Verify</button>
+        </div>
+
+        <!-- Panel 1: Login -->
+        <section id="panel-login" class="auth-panel flex flex-col gap-gutter-lg">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mb-gutter-xs">Welcome back, creator</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Sign in to access your scripts, thumbnails, and scheduled posts.</p>
+          </div>
+
+          <a href="../main-dashboard/MainDashboard.html" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-11 rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:bg-surface-container-highest font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] text-secondary" aria-hidden="true">account_circle</span>
+            <span>Continue with Google</span>
+          </a>
+
+          <div class="flex items-center gap-gutter-md">
+            <div class="h-px flex-1 bg-outline-variant"></div>
+            <span class="font-label text-label-sm text-outline">OR WITH EMAIL</span>
+            <div class="h-px flex-1 bg-outline-variant"></div>
+          </div>
+
+          <form onsubmit="event.preventDefault();" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email address</span>
+              <input type="email" value="maya@creatorstudio.io" required class="w-full px-gutter-md py-gutter-sm min-h-10 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none text-body-md">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Password</span>
+                <button type="button" onclick="switchAuthTab(&#39;forgot&#39;)" class="font-label text-label-sm text-primary hover:underline">Forgot password?</button>
+              </div>
+              <input type="password" value="••••••••••••" required class="w-full px-gutter-md py-gutter-sm min-h-10 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none text-body-md">
+            </label>
+
+            <a href="../main-dashboard/MainDashboard.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-11 rounded-md bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label text-label-lg transition-colors duration-state-change">
+              <span>Sign In to Studio</span>
+            </a>
+          </form>
+        </section>
+
+        <!-- Panel 2: Signup -->
+        <section id="panel-signup" hidden class="auth-panel flex flex-col gap-gutter-lg">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mb-gutter-xs">Create your studio account</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Start with 100 free AI credits. No credit card required.</p>
+          </div>
+
+          <a href="../main-dashboard/MainDashboard.html" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-11 rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:bg-surface-container-highest font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] text-secondary" aria-hidden="true">account_circle</span>
+            <span>Sign up with Google</span>
+          </a>
+
+          <form onsubmit="event.preventDefault(); switchAuthTab(&#39;verify&#39;);" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface">Creator or studio name</span>
+              <input type="text" placeholder="Maya Lin" required class="w-full px-gutter-md py-gutter-sm min-h-10 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none text-body-md">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface">Email address</span>
+              <input type="email" placeholder="maya@creatorstudio.io" required class="w-full px-gutter-md py-gutter-sm min-h-10 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none text-body-md">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface">Password</span>
+              <input type="password" placeholder="At least 8 characters" required class="w-full px-gutter-md py-gutter-sm min-h-10 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none text-body-md">
+            </label>
+            <button type="submit" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-11 rounded-md bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label text-label-lg transition-colors duration-state-change">
+              Create Free Account
+            </button>
+          </form>
+        </section>
+
+        <!-- Panel 3: Forgot Password -->
+        <section id="panel-forgot" hidden class="auth-panel flex flex-col gap-gutter-lg">
+          <div>
+            <h1 class="font-headline text-headline-lg text-on-surface mb-gutter-xs">Reset your password</h1>
+            <p class="font-body text-body-md text-on-surface-variant">Enter your account email and we will send a secure reset link.</p>
+          </div>
+          <form onsubmit="event.preventDefault(); document.getElementById(&#39;reset-sent-alert&#39;).hidden = false;" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface">Email address</span>
+              <input type="email" value="maya@creatorstudio.io" required class="w-full px-gutter-md py-gutter-sm min-h-10 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none text-body-md">
+            </label>
+            <button type="submit" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-11 rounded-md bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label text-label-lg transition-colors duration-state-change">
+              Send Reset Link
+            </button>
+          </form>
+          <div id="reset-sent-alert" hidden class="p-gutter-md rounded-md bg-surface-container border border-success/40 flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+            <p class="font-body text-body-sm text-on-surface">Reset instructions sent to maya@creatorstudio.io.</p>
+          </div>
+        </section>
+
+        <!-- Panel 4: Email Verification -->
+        <section id="panel-verify" hidden class="auth-panel flex flex-col gap-gutter-lg">
+          <div class="w-12 h-12 rounded-lg bg-primary-container/20 border border-primary/40 flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">mark_email_read</span>
+          </div>
+          <div>
+            <h1 class="font-headline text-headline-lg text-on-surface mb-gutter-xs">Verify your email</h1>
+            <p class="font-body text-body-md text-on-surface-variant">We sent a 6-digit verification code to <span class="text-on-surface font-medium">maya@creatorstudio.io</span>.</p>
+          </div>
+          <div class="grid grid-cols-6 gap-gutter-sm">
+            <input type="text" maxlength="1" value="4" aria-label="Digit 1" class="text-center h-12 rounded-md bg-surface-container-lowest border border-outline-variant focus:border-primary font-mono text-title-lg text-on-surface">
+            <input type="text" maxlength="1" value="8" aria-label="Digit 2" class="text-center h-12 rounded-md bg-surface-container-lowest border border-outline-variant focus:border-primary font-mono text-title-lg text-on-surface">
+            <input type="text" maxlength="1" value="2" aria-label="Digit 3" class="text-center h-12 rounded-md bg-surface-container-lowest border border-outline-variant focus:border-primary font-mono text-title-lg text-on-surface">
+            <input type="text" maxlength="1" value="9" aria-label="Digit 4" class="text-center h-12 rounded-md bg-surface-container-lowest border border-outline-variant focus:border-primary font-mono text-title-lg text-on-surface">
+            <input type="text" maxlength="1" value="1" aria-label="Digit 5" class="text-center h-12 rounded-md bg-surface-container-lowest border border-outline-variant focus:border-primary font-mono text-title-lg text-on-surface">
+            <input type="text" maxlength="1" value="7" aria-label="Digit 6" class="text-center h-12 rounded-md bg-surface-container-lowest border border-outline-variant focus:border-primary font-mono text-title-lg text-on-surface">
+          </div>
+          <a href="../main-dashboard/MainDashboard.html" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-[44px] rounded-md bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label text-label-lg transition-colors duration-state-change">
+            Verify &amp; Launch Studio
+          </a>
+        </section>
+      </div>
+
+      <p class="font-body text-body-sm text-outline">Protected by enterprise-grade SOC 2 encryption.</p>
+    </main>
+
+    <!-- Right Column: AI-Generated Content Preview -->
+    <aside class="lg:col-span-6 bg-surface-container-low border-t lg:border-t-0 lg:border-l border-outline-variant p-gutter-lg md:p-section flex flex-col justify-center gap-gutter-xl">
+      <div class="max-w-lg mx-auto w-full flex flex-col gap-gutter-lg">
+        <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant self-start">
+          <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">auto_awesome</span>
+          <span class="font-label text-label-md text-on-surface-variant">Live AI Studio Output</span>
+        </div>
+
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-balance">
+          &#34;Create Smarter. Grow Faster. Go Viral.&#34;
+        </h2>
+
+        <!-- Preview Card -->
+        <div class="rounded-xl bg-surface-container border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md shadow-xl">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="px-gutter-sm py-gutter-xs rounded bg-primary-container/20 text-primary font-label text-label-sm">YouTube Shorts</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">52s · 96% Hook Score</span>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-secondary" aria-hidden="true">trending_up</span>
+          </div>
+
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbpUigS9d5mRe-covNJHp0_YNMohPltM54ERoQfFpRA2ihhLLOOA-weHkTYCaU_N1q9VKNH-w8b3uekrnE6QARZ_NUwMQqku96htH3JDmjI0Au8_H6oEBrH1VkjceCnGIT-xMihAQTDk39JZYlDtMOdpC8hZ4A7533ZYHj0-qJHy90SnrTqLk1iwS9HUryHdHSFm-Zdlg69V8caZkKTELssPcuVpYI7JV7hyWwLbAjgZYBrxo6fguJn4E" alt="Studio microphone and camera setup preview" class="w-full h-44 object-cover rounded-lg border border-outline-variant" data-stitch-original-src="12ab30f3f7e3fb63===../../images/thumbnail_alt_1.jpg">
+
+          <div class="p-gutter-md rounded-md bg-surface-container-low border border-outline-variant">
+            <p class="font-label text-label-sm text-primary mb-gutter-xs">AI HOOK PREVIEW</p>
+            <p class="font-body text-body-md text-on-surface">
+              &#34;Stop guessing what the algorithm wants—here are the 3 retention triggers that took this channel from 4K to 420K subscribers.&#34;
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-gutter-xs">
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high font-mono text-mono-sm text-secondary">#CreatorWorkflow</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high font-mono text-mono-sm text-secondary">#YouTubeGrowth</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high font-mono text-mono-sm text-secondary">#AITools</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  <script>
+    function switchAuthTab(mode) {
+      document.querySelectorAll('.auth-tab').forEach((tab) => {
+        const active = tab.dataset.authTab === mode;
+        tab.setAttribute('aria-selected', String(active));
+        tab.className = active
+          ? 'auth-tab px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high text-on-surface font-label text-label-md'
+          : 'auth-tab px-gutter-sm py-gutter-xs rounded-sm text-on-surface-variant hover:text-on-surface font-label text-label-md';
+      });
+      document.querySelectorAll('.auth-panel').forEach((panel) => {
+        panel.hidden = panel.id !== 'panel-' + mode;
+      });
+    }
+    document.querySelectorAll('.auth-tab').forEach((tab) => {
+      tab.addEventListener('click', () => switchAuthTab(tab.dataset.authTab));
+    });
+  </script>
+
+
+</body></html>

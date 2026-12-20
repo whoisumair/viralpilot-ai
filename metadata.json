@@ -1,0 +1,6 @@
+{
+  "name": "ViralPilot AI",
+  "description": "Your AI-powered shortcut to viral content. Write retention-engineered scripts, craft captions and hashtags, discover trending ideas, design thumbnails, and schedule posts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
